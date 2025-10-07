@@ -1,0 +1,158 @@
+
+/*========== XL-DESKTOP : BETWEEN 1200px TO 1500PX. ==========*/
+@media (min-width: 1200px) and (max-width: 1500px) {
+   /* GLOBAL */
+   .container {
+      max-width: 1120px;
+   }
+   /* GLOBAL// */
+}
+
+/*========== LG + MD : BETWEEN 768PX TO 1199PX. ==========*/
+@media (min-width: 768px) and (max-width: 1199px) {
+   /* GLOBAL */
+   h1 {font-size: 35px;}
+   h2 {font-size: 28px;}
+   h3 {font-size: 24px;}
+   h4 {font-size: 20px;}
+   h5 {font-size: 16px;}
+   h6 {font-size: 15px;}
+   body {
+      font-size: 15px;
+   }
+   /* GLOBAL// */
+   
+   /* service */
+   .service-plane {
+      top: 70% !important;
+      width: 80%;
+   }
+}
+
+/*========== LG-DESKTOP : BETWEEN 992PX TO 1199px. ==========*/
+@media (min-width: 992px) and (max-width: 1199px) {
+   /* GLOBAL */
+   .container {
+      max-width: 920px;
+   }
+   /* GLOBAL// */
+}
+
+/*========== MD-TABLET : BETWEEN 768PX TO 991PX ==========*/
+@media (min-width: 768px) and (max-width: 991px) {
+   /* GLOBAL */
+   .container {
+      max-width: 750px;
+   }
+   /* GLOBAL// */
+
+}
+
+/*========== SMALL MOBILE : SMALLER THEN 767PX ==========*/
+@media (max-width: 767px) {
+   /* GLOBAL */
+   .container, .container-fluid, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+      padding-right: calc(var(--bs-gutter-x) * 1);
+      padding-left: calc(var(--bs-gutter-x) * 1);
+   }
+   h1 {
+      font-size: 24px;
+      line-height: 1.2;
+   }
+   h2 {font-size: 20px;}
+   h3 {font-size: 18px;}
+   h4 {font-size: 16px;}
+   h5 {font-size: 14px;}
+   h6 {font-size: 12px;}
+   body {
+      font-size: 14px;
+   }
+   small {
+      font-size: 11px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .logo img {
+      max-width: 12em;
+   }
+   .header-area {
+      padding-bottom: 1em;
+   }
+   
+   /* HEADER AREA// */
+
+   /* HERO AREA */
+   .hero-area {
+      padding-top: 1em;
+   }
+   .hero-img {
+      width: 125%;
+      transform: translate(43%);
+      max-width: none;
+   }
+   .hero-form .inline-list > * {
+      width: 100%;
+   }
+   .hero-plane {
+      width: 120%;
+      transform: translate(60%);
+      max-width: none;
+      bottom: -12% !important;
+   }
+   
+   /* HERO AREA// */
+
+   /* SERVICE AREA */
+   .service-wrap {
+      --bs-gutter-x: 5em;
+      --bs-gutter-y: 7em;
+   }
+   .service-plane {
+      top: 70% !important;
+      width: 95%;
+   }
+   .testimony-dots, .service-dots {
+      width: 15.5%;
+   }
+   .service-dots {
+      top: -3%;
+   }
+   .service-bg {
+      max-width: none;
+      width: auto !important;
+   }
+   /* SERVICE AREA// */
+
+   /* TESTIMONY AREA */
+   .testimony-dots {
+      top: 85% !important;
+      left: -2%;
+   }  
+   .testimony-slide p {
+      font-size: 1.125em;
+   }
+   .testimony-slide h5 {
+      font-size: 19px;
+   }
+   .testimony-img {
+      max-width: none;
+      width: 200% !important;
+      margin-left: -48%;
+   }
+   /* TESTIMONY AREA// */
+
+   /* FOOTER AREA */
+   .footer-menu a {
+      font-size: .9em;
+   }
+   /* FOOTER AREA// */
+}
+
+/*========== LARGE MOBILE : BETWEEN 480PX TO 767PX ==========*/
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+   .container {
+      max-width: 350px;
+   }
+}
+
